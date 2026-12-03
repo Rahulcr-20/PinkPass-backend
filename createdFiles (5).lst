@@ -1,0 +1,4 @@
+com/hostelease/controller/OutpassControllerTest.class
+com/hostelease/controller/AuthControllerTest.class
+com/hostelease/security/FirewallSecurityTest.class
+com/hostelease/service/OutpassServiceTest.class
